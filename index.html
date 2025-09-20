@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eustasea - Premium Catfish Business</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="assets/logo.png" alt="Eustasea Logo" class="logo-img">
+                    <span class="logo-text">Eustasea</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="menu.html" class="nav-link">Menu</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Welcome to Eustasea</h1>
+                <p>Premium Fresh Catfish Delivered to Your Doorstep</p>
+                <a href="menu.html" class="cta-button">Order Now</a>
+            </div>
+        </section>
+
+        <!-- Carousel 1 - Featured Products -->
+        <section class="carousel-section">
+            <h2>Featured Products</h2>
+            <div class="carousel" id="carousel1">
+                <div class="carousel-container">
+                    <div class="carousel-slide active">
+                        <img src="assets/carousel1-1.jpg" alt="Fresh Catfish">
+                        <div class="slide-content">
+                            <h3>Fresh Catfish</h3>
+                            <p>Premium quality catfish, freshly caught and processed</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="assets/carousel1-2.jpg" alt="Smoked Catfish">
+                        <div class="slide-content">
+                            <h3>Smoked Catfish</h3>
+                            <p>Traditionally smoked for that authentic flavor</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="assets/carousel1-3.jpg" alt="Catfish Fillets">
+                        <div class="slide-content">
+                            <h3>Catfish Fillets</h3>
+                            <p>Clean, boneless fillets ready for cooking</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn prev" onclick="prevSlide('carousel1')">&#10094;</button>
+                <button class="carousel-btn next" onclick="nextSlide('carousel1')">&#10095;</button>
+                <div class="carousel-dots">
+                    <span class="dot active" onclick="currentSlide('carousel1', 1)"></span>
+                    <span class="dot" onclick="currentSlide('carousel1', 2)"></span>
+                    <span class="dot" onclick="currentSlide('carousel1', 3)"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Carousel 2 - Our Process -->
+        <section class="carousel-section">
+            <h2>Our Process</h2>
+            <div class="carousel" id="carousel2">
+                <div class="carousel-container">
+                    <div class="carousel-slide active">
+                        <img src="assets/carousel2-1.jpg" alt="Fish Farming">
+                        <div class="slide-content">
+                            <h3>Sustainable Farming</h3>
+                            <p>We maintain the highest standards in catfish farming</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="assets/carousel2-2.jpg" alt="Processing">
+                        <div class="slide-content">
+                            <h3>Professional Processing</h3>
+                            <p>Modern facilities ensure hygiene and quality</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="assets/carousel2-3.jpg" alt="Delivery">
+                        <div class="slide-content">
+                            <h3>Fast Delivery</h3>
+                            <p>Quick and reliable delivery to your location</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn prev" onclick="prevSlide('carousel2')">&#10094;</button>
+                <button class="carousel-btn next" onclick="nextSlide('carousel2')">&#10095;</button>
+                <div class="carousel-dots">
+                    <span class="dot active" onclick="currentSlide('carousel2', 1)"></span>
+                    <span class="dot" onclick="currentSlide('carousel2', 2)"></span>
+                    <span class="dot" onclick="currentSlide('carousel2', 3)"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Carousel 3 - Customer Reviews -->
+        <section class="carousel-section">
+            <h2>What Our Customers Say</h2>
+            <div class="carousel" id="carousel3">
+                <div class="carousel-container">
+                    <div class="carousel-slide active">
+                        <img src="assets/carousel3-1.jpg" alt="Happy Customer">
+                        <div class="slide-content">
+                            <h3>Excellent Quality</h3>
+                            <p>"The freshest catfish I've ever bought. Highly recommended!"</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="assets/carousel3-2.jpg" alt="Satisfied Customer">
+                        <div class="slide-content">
+                            <h3>Great Service</h3>
+                            <p>"Fast delivery and amazing customer service. Will order again!"</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="assets/carousel3-3.jpg" alt="Regular Customer">
+                        <div class="slide-content">
+                            <h3>Best in Town</h3>
+                            <p>"Eustasea has become my go-to place for fresh catfish."</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn prev" onclick="prevSlide('carousel3')">&#10094;</button>
+                <button class="carousel-btn next" onclick="nextSlide('carousel3')">&#10095;</button>
+                <div class="carousel-dots">
+                    <span class="dot active" onclick="currentSlide('carousel3', 1)"></span>
+                    <span class="dot" onclick="currentSlide('carousel3', 2)"></span>
+                    <span class="dot" onclick="currentSlide('carousel3', 3)"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta-section">
+            <div class="cta-content">
+                <h2>Ready to Order?</h2>
+                <p>Get fresh, quality catfish delivered to your doorstep today!</p>
+                <a href="menu.html" class="cta-button">View Our Menu</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Eustasea</h3>
+                <p>Your trusted source for premium catfish products.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="https://wa.me/2347031096873"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-phone"></i> +234 703 109 6873</p>
+                <p><i class="fas fa-envelope"></i> info@eustasea.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</p>
+            </div>
+            <div class="footer-section">
+                <h3>Business Hours</h3>
+                <p>Mon - Fri: 8AM - 6PM</p>
+                <p>Saturday: 9AM - 4PM</p>
+                <p>Sunday: Closed</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Eustasea. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
